@@ -95,16 +95,11 @@ I'm a software engineer and founder from **Dar es Salaam, Tanzania**. I design a
 </p>
 
 <p align="center">
-  <a href="https://wakatime.com/@965d3a19-7d06-48f7-b33b-de8cc987db01"><img src="https://wakatime.com/badge/user/965d3a19-7d06-48f7-b33b-de8cc987db01.svg" alt="WakaTime"/></a>
-  <a href="https://user-badge.committers.top/tanzania_private/dawillygene"><img src="https://user-badge.committers.top/tanzania_private/dawillygene.svg" alt="committers.top badge"/></a>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dawillygene&bg_color=0a0d0f&color=10B981&line=10B981&point=38bdf8&area=true&area_color=10B981&hide_border=true&title_color=10B981" width="100%" alt="Contribution activity graph"/>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dawillygene/dawillygene/output/snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dawillygene/dawillygene/output/snake.svg"/>
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/dawillygene/dawillygene/output/snake-dark.svg"/>
-  </picture>
+  <img src="https://github-profile-trophy.vercel.app/?username=dawillygene&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="GitHub trophies"/>
 </p>
 
 <br/>
