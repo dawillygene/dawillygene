@@ -68,7 +68,6 @@ I'm a Software Engineer and full-stack developer from Dar es Salaam, Tanzania, w
 
 <p align="center">
   <a href="https://wakatime.com/@965d3a19-7d06-48f7-b33b-de8cc987db01"><img src="https://wakatime.com/badge/user/965d3a19-7d06-48f7-b33b-de8cc987db01.svg" alt="WakaTime"/></a>
-  <a href="https://user-badge.committers.top/tanzania_private/dawillygene"><img src="https://user-badge.committers.top/tanzania_private/dawillygene.svg" alt="committers.top badge"/></a>
 </p>
 
 <p align="center">
