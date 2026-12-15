@@ -95,11 +95,12 @@ I'm a software engineer and founder from **Dar es Salaam, Tanzania**. I design a
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dawillygene&bg_color=0a0d0f&color=10B981&line=10B981&point=38bdf8&area=true&area_color=10B981&hide_border=true&title_color=10B981" width="100%" alt="Contribution activity graph"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dawillygene&theme=github_dark" width="49%" alt="Profile details"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dawillygene&theme=github_dark&utcOffset=3" width="49%" alt="Productive time"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=dawillygene&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="GitHub trophies"/>
+  <img src="https://ghchart.rshah.org/10B981/dawillygene" width="100%" alt="Contribution chart"/>
 </p>
 
 <br/>
